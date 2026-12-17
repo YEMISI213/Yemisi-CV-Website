@@ -1,0 +1,23 @@
+header > div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header figure {
+    margin: 0;
+}
+
+header img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+}
